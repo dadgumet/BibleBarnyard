@@ -394,7 +394,7 @@ const videosData = {
                         videos: [
                             { id: 'prejudice1', title: 'Prejudice 1 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B23Prejudice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B23Prejudice_d.mp4' },
                             { id: 'prejudice2', title: 'Prejudice 2 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B24Prejudice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B24Prejudice_d.mp4' },
-                            // { id: 'prejudice3', title: 'Prejudice 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B25Prejudice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B25Prejudice_d.mp4' },
+                            { id: 'prejudice3', title: 'Prejudice 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B25Prejudice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B25Prejudice_d.mp4' },
                             // { id: 'prejudice4', title: 'Prejudice 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B26Prejudice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B26Prejudice_d.mp4' }
                         ]
                     }       
