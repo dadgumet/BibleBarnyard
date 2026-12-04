@@ -319,8 +319,8 @@ const videosData = {
                 // Each inner array is one column; values are category keys.
                 gridLayout: [
                     ['Worry', 'Fear', 'Obeying'],
-                    ['Faithfulness','NotAfraid'],
-                    ['SelfControl','Prejudice']
+                    ['Faithfulness','NotAfraid', 'SelfControl'],
+                    ['Prejudice', 'Sin'],
                 ],
                 categories: {
                     'Worry': {
@@ -397,7 +397,18 @@ const videosData = {
                             { id: 'prejudice3', title: 'Prejudice 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B25Prejudice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B25Prejudice_d.mp4' },
                             { id: 'prejudice4', title: 'Prejudice 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B26Prejudice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B26Prejudice_d.mp4' }
                         ]
-                    }       
+                    } ,
+                    'Sin': {
+                        emoji: '⚠️',
+                        episodes: 'Episodes 27-30',
+                        bibleBooks: 'Lamentations, Ezekiel',
+                        videos: [
+                            { id: 'sin1', title: 'Sin 1 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B27Sin_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B27Sin_d.mp4' },
+                            // { id: 'sin2', title: 'Sin 2 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B28Sin_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B28Sin_d.mp4' },
+                            // { id: 'sin3', title: 'Sin 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B29Sin_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B29Sin_d.mp4' },
+                            // { id: 'sin4', title: 'Sin 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B30Sin_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B30Sin_d.mp4' }
+                        ]
+                    }     
                 }
             }
         }
