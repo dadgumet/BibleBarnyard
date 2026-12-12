@@ -320,7 +320,7 @@ const videosData = {
                 gridLayout: [
                     ['Worry', 'Fear', 'Obeying'],
                     ['Faithfulness','NotAfraid', 'SelfControl'],
-                    ['Prejudice', 'Sin'],
+                    ['Prejudice', 'Sin', 'Honesty'],
                 ],
                 categories: {
                     'Worry': {
@@ -408,7 +408,18 @@ const videosData = {
                             { id: 'sin3', title: 'Sin 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B29Sin_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B29Sin_d.mp4' },
                             { id: 'sin4', title: 'Sin 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B30Sin_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B30Sin_d.mp4' }
                         ]
-                    }     
+                    } ,
+                    'Honesty': {
+                        emoji: '🤥',
+                        episodes: 'Episodes 31-34',
+                        bibleBooks: 'Ezekiel, Daniel',
+                        videos: [
+                            { id: 'honesty1', title: 'Honesty 1 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B31Honesty_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B31Honesty_d.mp4' },
+                            // { id: 'honesty2', title: 'Honesty 2 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B32Honesty_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B32Honesty_d.mp4' },
+                            // { id: 'honesty3', title: 'Honesty 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B33Honesty_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B33Honesty_d.mp4' },   
+                            // { id: 'honesty4', title: 'Honesty 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B34Honesty_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B34Honesty_d.mp4' }
+                        ]
+                    }
                 }
             }
         }
