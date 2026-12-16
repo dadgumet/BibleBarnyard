@@ -416,7 +416,7 @@ const videosData = {
                         videos: [
                             { id: 'honesty1', title: 'Honesty 1 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B31Honesty_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B31Honesty_d.mp4' },
                             { id: 'honesty2', title: 'Honesty 2 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B32Honesty_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B32Honesty_d.mp4' },
-                            // { id: 'honesty3', title: 'Honesty 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B33Honesty_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B33Honesty_d.mp4' },   
+                            { id: 'honesty3', title: 'Honesty 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B33Honesty_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B33Honesty_d.mp4' },   
                             // { id: 'honesty4', title: 'Honesty 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B34Honesty_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B34Honesty_d.mp4' }
                         ]
                     }
