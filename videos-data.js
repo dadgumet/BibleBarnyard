@@ -318,9 +318,9 @@ const videosData = {
                 // gridLayout defines how categories are arranged in columns.
                 // Each inner array is one column; values are category keys.
                 gridLayout: [
-                    ['Worry', 'Fear', 'Obeying'],
-                    ['Faithfulness','NotAfraid', 'SelfControl'],
-                    ['Prejudice', 'Sin', 'Honesty'],
+                    ['Worry', 'Fear', 'Obeying','Faithfulness'],
+                    ['NotAfraid', 'SelfControl', 'Prejudice'],
+                    ['Sin', 'Honesty', 'Sacrifice'],
                 ],
                 categories: {
                     'Worry': {
@@ -418,6 +418,17 @@ const videosData = {
                             { id: 'honesty2', title: 'Honesty 2 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B32Honesty_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B32Honesty_d.mp4' },
                             { id: 'honesty3', title: 'Honesty 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B33Honesty_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B33Honesty_d.mp4' },   
                             { id: 'honesty4', title: 'Honesty 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B34Honesty_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B34Honesty_d.mp4' }
+                        ]
+                    },
+                    'Sacrifice': {
+                        emoji: '🩸',
+                        episodes: 'Episodes 35-38',
+                        bibleBooks: 'Daniel',
+                        videos: [
+                            { id: 'sacrifice1', title: 'Sacrifice 1 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B35Sacrifice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B35Sacrifice_d.mp4' },
+                            // { id: 'sacrifice2', title: 'Sacrifice 2 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B36Sacrifice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B36Sacrifice_d.mp4' },
+                            // { id: 'sacrifice3', title: 'Sacrifice 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B37Sacrifice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B37Sacrifice_d.mp4' },
+                            // { id: 'sacrifice4', title: 'Sacrifice 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B38Sacrifice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B38Sacrifice_d.mp4' }
                         ]
                     }
                 }
