@@ -426,7 +426,7 @@ const videosData = {
                         bibleBooks: 'Daniel',
                         videos: [
                             { id: 'sacrifice1', title: 'Sacrifice 1 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B35Sacrifice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B35Sacrifice_d.mp4' },
-                            // { id: 'sacrifice2', title: 'Sacrifice 2 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B36Sacrifice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B36Sacrifice_d.mp4' },
+                            { id: 'sacrifice2', title: 'Sacrifice 2 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B36Sacrifice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B36Sacrifice_d.mp4' },
                             // { id: 'sacrifice3', title: 'Sacrifice 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B37Sacrifice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B37Sacrifice_d.mp4' },
                             // { id: 'sacrifice4', title: 'Sacrifice 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B38Sacrifice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B38Sacrifice_d.mp4' }
                         ]
