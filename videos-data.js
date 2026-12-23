@@ -436,6 +436,43 @@ const videosData = {
         }
         
     },
+    'Bible Backyard': {
+        emoji: '🏡',
+        categories: {
+            'Episodes': {
+                emoji: '🎬',
+                episodes: 'Episodes 1',
+                videos: [
+                    { id: 'backyard1', title: 'Episode 1 - The Big Boat Show', stream: 'https://assets.biblebarnyard.com/series/Back/A_01_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_01_d.mp4' },
+                    // { id: 'backyard2', title: 'Episode 2', stream: 'https://assets.biblebarnyard.com/series/Back/A_02_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_02_d.mp4' },
+                    // { id: 'backyard3', title: 'Episode 3', stream: 'https://assets.biblebarnyard.com/series/Back/A_03_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_03_d.mp4' },
+                    // { id: 'backyard4', title: 'Episode 4', stream: 'https://assets.biblebarnyard.com/series/Back/A_04_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_04_d.mp4' },
+                    // { id: 'backyard5', title: 'Episode 5', stream: 'https://assets.biblebarnyard.com/series/Back/A_05_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_05_d.mp4' },
+                    // { id: 'backyard6', title: 'Episode 6', stream: 'https://assets.biblebarnyard.com/series/Back/A_06_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_06_d.mp4' },
+                    // { id: 'backyard7', title: 'Episode 7', stream: 'https://assets.biblebarnyard.com/series/Back/A_07_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_07_d.mp4' },
+                    // { id: 'backyard8', title: 'Episode 8', stream: 'https://assets.biblebarnyard.com/series/Back/A_08_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_08_d.mp4' },
+                    // { id: 'backyard9', title: 'Episode 9', stream: 'https://assets.biblebarnyard.com/series/Back/A_09_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_09_d.mp4' },
+                    // { id: 'backyard10', title: 'Episode 10', stream: 'https://assets.biblebarnyard.com/series/Back/A_10_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_10_d.mp4' },
+                    // { id: 'backyard11', title: 'Episode 11', stream: 'https://assets.biblebarnyard.com/series/Back/A_11_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_11_d.mp4' },
+                    // { id: 'backyard12', title: 'Episode 12', stream: 'https://assets.biblebarnyard.com/series/Back/A_12_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_12_d.mp4' },
+                    // { id: 'backyard13', title: 'Episode 13', stream: 'https://assets.biblebarnyard.com/series/Back/A_13_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_13_d.mp4' },
+                    // { id: 'backyard14', title: 'Episode 14', stream: 'https://assets.biblebarnyard.com/series/Back/A_14_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_14_d.mp4' },
+                    // { id: 'backyard15', title: 'Episode 15', stream: 'https://assets.biblebarnyard.com/series/Back/A_15_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_15_d.mp4' },
+                    // { id: 'backyard16', title: 'Episode 16', stream: 'https://assets.biblebarnyard.com/series/Back/A_16_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_16_d.mp4' },
+                    // { id: 'backyard17', title: 'Episode 17', stream: 'https://assets.biblebarnyard.com/series/Back/A_17_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_17_d.mp4' },
+                    // { id: 'backyard18', title: 'Episode 18', stream: 'https://assets.biblebarnyard.com/series/Back/A_18_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_18_d.mp4' },
+                    // { id: 'backyard19', title: 'Episode 19', stream: 'https://assets.biblebarnyard.com/series/Back/A_19_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_19_d.mp4' },
+                    // { id: 'backyard20', title: 'Episode 20', stream: 'https://assets.biblebarnyard.com/series/Back/A_20_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_20_d.mp4' },
+                    // { id: 'backyard21', title: 'Episode 21', stream: 'https://assets.biblebarnyard.com/series/Back/A_21_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_21_d.mp4' },
+                    // { id: 'backyard22', title: 'Episode 22', stream: 'https://assets.biblebarnyard.com/series/Back/A_22_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_22_d.mp4' },
+                    // { id: 'backyard23', title: 'Episode 23', stream: 'https://assets.biblebarnyard.com/series/Back/A_23_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_23_d.mp4' },
+                    // { id: 'backyard24', title: 'Episode 24', stream: 'https://assets.biblebarnyard.com/series/Back/A_24_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_24_d.mp4' },
+                    // { id: 'backyard25', title: 'Episode 25', stream: 'https://assets.biblebarnyard.com/series/Back/A_25_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_25_d.mp4' },
+                    // { id: 'backyard26', title: 'Episode 26', stream: 'https://assets.biblebarnyard.com/series/Back/A_26_s.mp4', download: 'https://assets.biblebarnyard.com/series/Back/A_26_d.mp4' }
+                ]
+            }
+        }
+    },
     'Specials': {
         emoji: '✨',
         categories: {
