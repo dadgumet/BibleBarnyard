@@ -319,8 +319,8 @@ const videosData = {
                 // Each inner array is one column; values are category keys.
                 gridLayout: [
                     ['Worry', 'Fear', 'Obeying','Faithfulness'],
-                    ['NotAfraid', 'SelfControl', 'Prejudice'],
-                    ['Sin', 'Honesty', 'Sacrifice'],
+                    ['NotAfraid', 'SelfControl', 'Prejudice', 'Sin'],
+                    ['Honesty', 'Sacrifice', 'Angels'],
                 ],
                 categories: {
                     'Worry': {
@@ -429,6 +429,17 @@ const videosData = {
                             { id: 'sacrifice2', title: 'Sacrifice 2 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B36Sacrifice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B36Sacrifice_d.mp4' },
                             { id: 'sacrifice3', title: 'Sacrifice 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B37Sacrifice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B37Sacrifice_d.mp4' },
                             { id: 'sacrifice4', title: 'Sacrifice 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B38Sacrifice_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B38Sacrifice_d.mp4' }
+                        ]
+                    },
+                    'Angels': {
+                        emoji: '😇',
+                        episodes: 'Episodes 39-42',
+                        bibleBooks: 'Hosea',
+                        videos: [
+                            { id: 'angels1', title: 'Angels 1 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B39Angels_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B39Angels_d.mp4' },
+                            // { id: 'angels2', title: 'Angels 2 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B40Angels_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B40Angels_d.mp4' },
+                            // { id: 'angels3', title: 'Angels 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B41Angels_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B41Angels_d.mp4' },
+                            // { id: 'angels4', title: 'Angels 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B42Angels_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B42Angels_d.mp4' }
                         ]
                     }
                 }
