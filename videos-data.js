@@ -439,7 +439,7 @@ const videosData = {
                             { id: 'angels1', title: 'Angels 1 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B39Angels_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B39Angels_d.mp4' },
                             { id: 'angels2', title: 'Angels 2 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B40Angels_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B40Angels_d.mp4' },
                             { id: 'angels3', title: 'Angels 3 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B41Angels_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B41Angels_d.mp4' },
-                            // { id: 'angels4', title: 'Angels 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B42Angels_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B42Angels_d.mp4' }
+                            { id: 'angels4', title: 'Angels 4 of 4', stream: 'https://assets.biblebarnyard.com/series/B/B42Angels_s.mp4', download: 'https://assets.biblebarnyard.com/series/B/B42Angels_d.mp4' }
                         ]
                     }
                 }
